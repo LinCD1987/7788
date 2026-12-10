@@ -1,0 +1,757 @@
+# Google AI Studio / Gemini API + ChatGPT / OpenAI API  生成: 2026-12-10 09:44:43  共 74 个节点
+port: 7890
+socks-port: 7891
+allow-lan: false
+mode: "rule"
+log-level: "info"
+proxies:
+  - name: "🇹🇼 台湾3"
+    server: "er8u54dh.df6h451rh.xin"
+    port: 443
+    type: "anytls"
+    password: "2902c46c8493"
+    tls: true
+    servername: "px.ads.linkedin.com"
+    skip-cert-verify: true
+  - name: "🇹🇼_TW_台湾_IPV4 (2)"
+    server: "a54ge.df6h451rh.xin"
+    port: 443
+    type: "anytls"
+    password: "0324fbc29561"
+    tls: true
+    servername: "docs.microsoft.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇼_TW_台湾_IPV4"
+    server: "mfjh645drfj1dr6j5.df6h451rh.xin"
+    port: 443
+    type: "anytls"
+    password: "0324fbc29561"
+    tls: true
+    servername: "px.ads.linkedin.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+  - name: "🇹🇼_TW_台湾_IPV4 (3)"
+    server: "rtifgjdr.df6h451rh.xin"
+    port: 443
+    type: "anytls"
+    password: "2902c46c8493"
+    tls: true
+    servername: "docs.microsoft.com"
+    skip-cert-verify: true
+  - name: "DE德国(mibei77.com 米贝节点分享) (19)"
+    server: "47.254.183.65"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "🇩🇪_DE_德国_IPV4"
+    server: "47.254.149.88"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "🇺🇸_US_美国_IPV4 (4)"
+    server: "38.6.222.132"
+    port: 11008
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 11
+    down_mbps: 55
+  - name: "🇺🇸_US_美国_IPV4 (5)"
+    server: "38.6.222.131"
+    port: 11008
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 11
+    down_mbps: 55
+  - name: "DE德国(mibei77.com 米贝节点分享) (2)"
+    server: "153.56.230.6"
+    port: 443
+    type: "vless"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: true
+    servername: "0592efg.us8.h1clayd.click"
+    client-fingerprint: "edge"
+    reality-opts:
+      public-key: "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk"
+      short-id: "bd8f712209a9c283"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "99f2107b03f8"
+  - name: "🇺🇸_US_美国_IPV4 (2)"
+    server: "137.175.82.42"
+    port: 20022
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 20
+    down_mbps: 20
+  - name: "🇺🇸US_15|84KB/s|R002-260618 [ea1befc94c60]"
+    server: "137.175.22.84"
+    port: 443
+    type: "http"
+  - name: "🇩🇪DE_1|1.2MB/s"
+    server: "172.64.69.89"
+    port: 443
+    type: "http"
+  - name: "🇺🇸US_4|338KB/s [cf879bee4e97]"
+    server: "138.199.35.196"
+    port: 9002
+    type: "http"
+  - name: "🇺🇸US_4|143KB/s|R002-260618 [54fae4ceb8c7]"
+    server: "138.199.35.216"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_8|940KB/s|P002-260618 [111aaa619f5f]"
+    server: "84.17.47.123"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇺🇸US_6|307KB/s [518e0351a46f]"
+    server: "138.199.35.203"
+    port: 9002
+    type: "http"
+  - name: "🇺🇸US_3|175KB/s|R002-260618 [edefc1e55ed7]"
+    server: "138.199.35.214"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴 罗马尼亚-88784180"
+    server: "193.176.84.25"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-31AA0468"
+    server: "193.176.84.39"
+    port: 9002
+    type: "http"
+  - name: "❓Other_1|298KB/s|P002-260618 [a09d024d4dff]"
+    server: "193.176.84.37"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]"
+    server: "193.176.84.26"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-7139EA68"
+    server: "193.176.84.37"
+    port: 9002
+    type: "http"
+  - name: "🇺🇸US_7|170KB/s|R002-260618 [270506a48418]"
+    server: "138.199.35.202"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_1|235KB/s|R002-260618 [89c9a614ae47]"
+    server: "193.176.84.17"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇳🇱NL_9|235KB/s|K001-260618 [378b1d5ed2ba]"
+    server: "84.17.47.147"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]"
+    server: "137.175.22.41"
+    port: 443
+    type: "http"
+  - name: "🇺🇸_US_美国_IPV4 (3)"
+    server: "137.175.82.41"
+    port: 20022
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 11
+    down_mbps: 55
+  - name: "🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]"
+    server: "185.246.153.42"
+    port: 443
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-BB6FE7AB"
+    server: "193.176.84.24"
+    port: 9002
+    type: "http"
+  - name: "🇺🇸US_5|293KB/s|P002-260618 [c3059253814a]"
+    server: "138.199.35.198"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]"
+    server: "84.17.47.146"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_1|410KB/s [6de6cd1297d7]"
+    server: "193.176.84.33"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-92A1C841"
+    server: "193.176.84.32"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_12|263KB/s|P002-260618 [fdfaed0d529a]"
+    server: "84.17.47.125"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "None"
+  - name: "🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]"
+    server: "84.17.47.126"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴RO_1|1.4MB/s|R002-260618 [c6283ad90b98]"
+    server: "193.176.84.30"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_6|286KB/s|P002-260618 [441de0340377]"
+    server: "84.17.47.125"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇷🇴RO_2|474KB/s|R002-260618 [f438a8f40ada]"
+    server: "193.176.84.23"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴 罗马尼亚-788320FD"
+    server: "193.176.84.34"
+    port: 9002
+    type: "http"
+  - name: "🇺🇸 美国3"
+    server: "172.235.32.253"
+    port: 443
+    type: "vless"
+    uuid: "62fe4c8e-2620-478c-9c39-3d4e12848ff4"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA"
+      short-id: "ac184496"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇳🇱NL_9|276KB/s|P002-260618 [e4e8d92b2a08]"
+    server: "5.255.118.82"
+    port: 443
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇺🇸_US_美国_IPV4"
+    server: "172.235.32.253"
+    port: 443
+    type: "vless"
+    uuid: "62fe4c8e-2620-478c-9c39-3d4e12848ff4"
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA"
+      short-id: "ac184496"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]"
+    server: "185.140.209.235"
+    port: 443
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴RO_2|186KB/s [681ab62eb83f]"
+    server: "193.176.84.35"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-DF4D881C"
+    server: "193.176.84.19"
+    port: 9002
+    type: "http"
+  - name: "🏁 未知-4B5E5F42"
+    server: "193.176.84.36"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-79ABF0C2"
+    server: "193.176.84.40"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-7112DD44"
+    server: "193.176.84.26"
+    port: 9002
+    type: "http"
+  - name: "🇫🇷_FR_法国_IPV6 (2)"
+    server: "2001:bc8:32d7:17b::5"
+    port: 22000
+    type: "hysteria2"
+    password: "dongtaiwang.com"
+    tls: true
+    servername: "www.microsoft.com"
+    skip-cert-verify: true
+  - name: "🇷🇴 罗马尼亚-C180F418"
+    server: "193.176.84.20"
+    port: 9002
+    type: "http"
+  - name: "🇺🇸 美国1"
+    server: "172.233.129.172"
+    port: 443
+    type: "vless"
+    uuid: "40a4b915-5e6f-4316-9bb1-e899f30608e3"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4"
+      short-id: "5818adc3"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇷🇴 罗马尼亚-A1103FFB"
+    server: "193.176.84.31"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-6F2EA36F"
+    server: "193.176.84.27"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_2|206KB/s|K001-260618 [266b985728bf]"
+    server: "193.176.84.36"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "塞浦路斯(mibei77.com 米贝节点分享) (3)"
+    server: "45.15.179.54"
+    port: 443
+    type: "vless"
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    tls: true
+    servername: "bdc5a0t.lt4.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
+      short-id: "0b7a02ad3ef5b4e3"
+  - name: "🇺🇸_US_美国_IPV4_2"
+    server: "172.233.129.172"
+    port: 443
+    type: "vless"
+    uuid: "40a4b915-5e6f-4316-9bb1-e899f30608e3"
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4"
+      short-id: "5818adc3"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "美国(yudou99.com 玉豆分享) (79)"
+    server: "45.15.179.54"
+    port: 443
+    type: "vless"
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    tls: true
+    servername: "bdc5a0t.lt4.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
+      short-id: "0b7a02ad3ef5b4e3"
+  - name: "DE德国(mibei77.com 米贝节点分享) (4)"
+    server: "47.254.149.216"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "🇦🇺 澳大利亚-43311E6E"
+    server: "103.62.50.130"
+    port: 443
+    type: "http"
+  - name: "🇳🇱_荷兰 (20)"
+    server: "13.141.36.164"
+    port: 443
+    type: "vless"
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    tls: true
+    servername: "ea3933t.fi1.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY"
+      short-id: "8bb8b79f1b956c75"
+  - name: "🇯🇵 日本3"
+    server: "139.162.91.182"
+    port: 443
+    type: "vless"
+    uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU"
+      short-id: "db1a5f5e"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "未知 VLESS-32 | free-nodes"
+    server: "164.5.225.125"
+    port: 443
+    type: "vless"
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]"
+    server: "45.201.39.74"
+    port: 62000
+    type: "socks5"
+    username: "y2stTQnf"
+    password: "wj2sNvDu"
+  - name: "🇫🇮_芬兰 (3)"
+    server: "164.5.225.125"
+    port: 443
+    type: "vless"
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "🇯🇵_日本 (4)"
+    server: "139.162.91.137"
+    port: 443
+    type: "vless"
+    uuid: "5e6575a1-459c-4077-ac3d-92dea966ad7c"
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw"
+      short-id: "0c0c806b"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇯🇵_日本 (9)"
+    server: "45.63.127.213"
+    port: 443
+    type: "vless"
+    uuid: "73b158d1-ee95-4970-ab37-aa2609612e9f"
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA"
+      short-id: "b68f7194"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇯🇵_日本 (8)"
+    server: "139.162.91.182"
+    port: 443
+    type: "vless"
+    uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU"
+      short-id: "db1a5f5e"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇯🇵 日本4"
+    server: "172.105.197.24"
+    port: 443
+    type: "vless"
+    uuid: "81f4e114-5a60-41b5-9038-8d742380c84f"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms"
+      short-id: "772bef67"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇯🇵 日本2"
+    server: "139.162.91.247"
+    port: 443
+    type: "vless"
+    uuid: "8cfdacf8-e781-42f0-9872-8d1d22469de5"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "_gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8"
+      short-id: "536d7739"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "未知 VLESS-37 | free-nodes"
+    server: "13.141.51.162"
+    port: 443
+    type: "vless"
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
+      short-id: "e1fe01eaac657173"
+  - name: "🇯🇵_日本 (6)"
+    server: "139.162.91.235"
+    port: 443
+    type: "vless"
+    uuid: "df11261b-e25e-4dd5-8f41-752e00d53f00"
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ"
+      short-id: "04bc2d25"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇯🇵_日本 (5)"
+    server: "45.76.100.165"
+    port: 443
+    type: "vless"
+    uuid: "53427844-5ef5-4030-abbf-ec359c61e81d"
+    tls: true
+    servername: "itunes.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A"
+      short-id: "9dde1fdb"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "日本(yudou99.com 玉豆分享) (7)_2"
+    server: "194.147.173.117"
+    port: 443
+    type: "vless"
+    uuid: "fda89998-7e9a-4494-857a-cd0d00661b58"
+    tls: true
+    servername: "uk1.connectsuite.org"
+    network: "ws"
+    ws-opts:
+      path: "/cdn-cgi/ws"
+      headers:
+        Host: "uk1.connectsuite.org"
+  - name: "🏁 未知-A410DB6D"
+    server: "5.255.99.75"
+    port: 1080
+    type: "socks5"
+proxy-groups:
+  - name: "🚀 选择节点"
+    type: "select"
+    proxies:
+      - "🇹🇼 台湾3"
+      - "🇹🇼_TW_台湾_IPV4 (2)"
+      - "🇹🇼_TW_台湾_IPV4"
+      - "🇹🇼_TW_台湾_IPV4 (3)"
+      - "DE德国(mibei77.com 米贝节点分享) (19)"
+      - "🇩🇪_DE_德国_IPV4"
+      - "🇺🇸_US_美国_IPV4 (4)"
+      - "🇺🇸_US_美国_IPV4 (5)"
+      - "DE德国(mibei77.com 米贝节点分享) (2)"
+      - "🇺🇸_US_美国_IPV4 (2)"
+      - "🇺🇸US_15|84KB/s|R002-260618 [ea1befc94c60]"
+      - "🇩🇪DE_1|1.2MB/s"
+      - "🇺🇸US_4|338KB/s [cf879bee4e97]"
+      - "🇺🇸US_4|143KB/s|R002-260618 [54fae4ceb8c7]"
+      - "🇳🇱NL_8|940KB/s|P002-260618 [111aaa619f5f]"
+      - "🇺🇸US_6|307KB/s [518e0351a46f]"
+      - "🇺🇸US_3|175KB/s|R002-260618 [edefc1e55ed7]"
+      - "🇷🇴 罗马尼亚-88784180"
+      - "🇷🇴 罗马尼亚-31AA0468"
+      - "❓Other_1|298KB/s|P002-260618 [a09d024d4dff]"
+      - "🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]"
+      - "🇷🇴 罗马尼亚-7139EA68"
+      - "🇺🇸US_7|170KB/s|R002-260618 [270506a48418]"
+      - "🇷🇴RO_1|235KB/s|R002-260618 [89c9a614ae47]"
+      - "🇳🇱NL_9|235KB/s|K001-260618 [378b1d5ed2ba]"
+      - "🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]"
+      - "🇺🇸_US_美国_IPV4 (3)"
+      - "🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]"
+      - "🇷🇴 罗马尼亚-BB6FE7AB"
+      - "🇺🇸US_5|293KB/s|P002-260618 [c3059253814a]"
+      - "🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]"
+      - "🇷🇴RO_1|410KB/s [6de6cd1297d7]"
+      - "🇷🇴 罗马尼亚-92A1C841"
+      - "🇳🇱NL_12|263KB/s|P002-260618 [fdfaed0d529a]"
+      - "🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]"
+      - "🇷🇴RO_1|1.4MB/s|R002-260618 [c6283ad90b98]"
+      - "🇳🇱NL_6|286KB/s|P002-260618 [441de0340377]"
+      - "🇷🇴RO_2|474KB/s|R002-260618 [f438a8f40ada]"
+      - "🇷🇴 罗马尼亚-788320FD"
+      - "🇺🇸 美国3"
+      - "🇳🇱NL_9|276KB/s|P002-260618 [e4e8d92b2a08]"
+      - "🇺🇸_US_美国_IPV4"
+      - "🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]"
+      - "🇷🇴RO_2|186KB/s [681ab62eb83f]"
+      - "🇷🇴 罗马尼亚-DF4D881C"
+      - "🏁 未知-4B5E5F42"
+      - "🇷🇴 罗马尼亚-79ABF0C2"
+      - "🇷🇴 罗马尼亚-7112DD44"
+      - "🇫🇷_FR_法国_IPV6 (2)"
+      - "🇷🇴 罗马尼亚-C180F418"
+      - "🇺🇸 美国1"
+      - "🇷🇴 罗马尼亚-A1103FFB"
+      - "🇷🇴 罗马尼亚-6F2EA36F"
+      - "🇷🇴RO_2|206KB/s|K001-260618 [266b985728bf]"
+      - "塞浦路斯(mibei77.com 米贝节点分享) (3)"
+      - "🇺🇸_US_美国_IPV4_2"
+      - "美国(yudou99.com 玉豆分享) (79)"
+      - "DE德国(mibei77.com 米贝节点分享) (4)"
+      - "🇦🇺 澳大利亚-43311E6E"
+      - "🇳🇱_荷兰 (20)"
+      - "🇯🇵 日本3"
+      - "未知 VLESS-32 | free-nodes"
+      - "🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]"
+      - "🇫🇮_芬兰 (3)"
+      - "🇯🇵_日本 (4)"
+      - "🇯🇵_日本 (9)"
+      - "🇯🇵_日本 (8)"
+      - "🇯🇵 日本4"
+      - "🇯🇵 日本2"
+      - "未知 VLESS-37 | free-nodes"
+      - "🇯🇵_日本 (6)"
+      - "🇯🇵_日本 (5)"
+      - "日本(yudou99.com 玉豆分享) (7)_2"
+      - "🏁 未知-A410DB6D"
+      - "DIRECT"
+  - name: "♻️ 自动选择"
+    type: "url-test"
+    proxies:
+      - "🇹🇼 台湾3"
+      - "🇹🇼_TW_台湾_IPV4 (2)"
+      - "🇹🇼_TW_台湾_IPV4"
+      - "🇹🇼_TW_台湾_IPV4 (3)"
+      - "DE德国(mibei77.com 米贝节点分享) (19)"
+      - "🇩🇪_DE_德国_IPV4"
+      - "🇺🇸_US_美国_IPV4 (4)"
+      - "🇺🇸_US_美国_IPV4 (5)"
+      - "DE德国(mibei77.com 米贝节点分享) (2)"
+      - "🇺🇸_US_美国_IPV4 (2)"
+      - "🇺🇸US_15|84KB/s|R002-260618 [ea1befc94c60]"
+      - "🇩🇪DE_1|1.2MB/s"
+      - "🇺🇸US_4|338KB/s [cf879bee4e97]"
+      - "🇺🇸US_4|143KB/s|R002-260618 [54fae4ceb8c7]"
+      - "🇳🇱NL_8|940KB/s|P002-260618 [111aaa619f5f]"
+      - "🇺🇸US_6|307KB/s [518e0351a46f]"
+      - "🇺🇸US_3|175KB/s|R002-260618 [edefc1e55ed7]"
+      - "🇷🇴 罗马尼亚-88784180"
+      - "🇷🇴 罗马尼亚-31AA0468"
+      - "❓Other_1|298KB/s|P002-260618 [a09d024d4dff]"
+      - "🇷🇴RO_3|123KB/s|P002-260618 [9abd31395353]"
+      - "🇷🇴 罗马尼亚-7139EA68"
+      - "🇺🇸US_7|170KB/s|R002-260618 [270506a48418]"
+      - "🇷🇴RO_1|235KB/s|R002-260618 [89c9a614ae47]"
+      - "🇳🇱NL_9|235KB/s|K001-260618 [378b1d5ed2ba]"
+      - "🇺🇸US_12|284KB/s|R002-260618 [b8a3c5c15c6f]"
+      - "🇺🇸_US_美国_IPV4 (3)"
+      - "🇳🇱NL_7|98KB/s|R002-260618 [8befcd8cfe66]"
+      - "🇷🇴 罗马尼亚-BB6FE7AB"
+      - "🇺🇸US_5|293KB/s|P002-260618 [c3059253814a]"
+      - "🇳🇱NL_4|2.4MB/s|P002-260618 [5d22a4a266cd]"
+      - "🇷🇴RO_1|410KB/s [6de6cd1297d7]"
+      - "🇷🇴 罗马尼亚-92A1C841"
+      - "🇳🇱NL_12|263KB/s|P002-260618 [fdfaed0d529a]"
+      - "🇳🇱NL_10|209KB/s|R002-260618 [206e55a559c1]"
+      - "🇷🇴RO_1|1.4MB/s|R002-260618 [c6283ad90b98]"
+      - "🇳🇱NL_6|286KB/s|P002-260618 [441de0340377]"
+      - "🇷🇴RO_2|474KB/s|R002-260618 [f438a8f40ada]"
+      - "🇷🇴 罗马尼亚-788320FD"
+      - "🇺🇸 美国3"
+      - "🇳🇱NL_9|276KB/s|P002-260618 [e4e8d92b2a08]"
+      - "🇺🇸_US_美国_IPV4"
+      - "🇳🇱NL_5|224KB/s|P002-260618 [e012a4e53a46]"
+      - "🇷🇴RO_2|186KB/s [681ab62eb83f]"
+      - "🇷🇴 罗马尼亚-DF4D881C"
+      - "🏁 未知-4B5E5F42"
+      - "🇷🇴 罗马尼亚-79ABF0C2"
+      - "🇷🇴 罗马尼亚-7112DD44"
+      - "🇫🇷_FR_法国_IPV6 (2)"
+      - "🇷🇴 罗马尼亚-C180F418"
+      - "🇺🇸 美国1"
+      - "🇷🇴 罗马尼亚-A1103FFB"
+      - "🇷🇴 罗马尼亚-6F2EA36F"
+      - "🇷🇴RO_2|206KB/s|K001-260618 [266b985728bf]"
+      - "塞浦路斯(mibei77.com 米贝节点分享) (3)"
+      - "🇺🇸_US_美国_IPV4_2"
+      - "美国(yudou99.com 玉豆分享) (79)"
+      - "DE德国(mibei77.com 米贝节点分享) (4)"
+      - "🇦🇺 澳大利亚-43311E6E"
+      - "🇳🇱_荷兰 (20)"
+      - "🇯🇵 日本3"
+      - "未知 VLESS-32 | free-nodes"
+      - "🇹🇭TH_1|299KB/s|K001-260618 [c6bc9706b37b]"
+      - "🇫🇮_芬兰 (3)"
+      - "🇯🇵_日本 (4)"
+      - "🇯🇵_日本 (9)"
+      - "🇯🇵_日本 (8)"
+      - "🇯🇵 日本4"
+      - "🇯🇵 日本2"
+      - "未知 VLESS-37 | free-nodes"
+      - "🇯🇵_日本 (6)"
+      - "🇯🇵_日本 (5)"
+      - "日本(yudou99.com 玉豆分享) (7)_2"
+      - "🏁 未知-A410DB6D"
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+rules:
+  - "MATCH,🚀 选择节点"
