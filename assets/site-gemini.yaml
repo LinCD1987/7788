@@ -1,22 +1,28 @@
-# Google AI Studio / Gemini API  生成: 2026-12-30 07:31:03  共 7 个节点
+# Google AI Studio / Gemini API  生成: 2026-12-30 07:45:09  共 7 个节点
 port: 7890
 socks-port: 7891
 allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇩🇪 德国 | DEU 2"
-    server: "34.254.180.71"
-    port: 443
-    type: "ss"
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
   - name: "🇩🇪 德国 | DEU 12"
     server: "8.209.96.89"
     port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "🇩🇪 德国 | DEU 2"
+    server: "34.254.180.71"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
+  - name: "🇮🇹 意大利 | ITA 5"
+    server: "202.50.253.74"
+    port: 19999
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
   - name: "🇩🇪 德国 | DEU 7"
     server: "151.242.31.35"
     port: 1270
@@ -27,12 +33,18 @@ proxies:
     tls: true
     servername: "xmfhlpy.com"
     skip-cert-verify: true
-  - name: "🇮🇹 意大利 | ITA 5"
-    server: "202.50.253.74"
-    port: 19999
-    type: "ss"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+  - name: "🇮🇹 意大利 | ITA 9"
+    server: "202.50.253.79"
+    port: 52014
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
   - name: "🇮🇹 意大利 | ITA 11"
     server: "202.50.253.78"
     port: 11371
@@ -55,40 +67,28 @@ proxies:
     reality-opts:
       public-key: "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI"
       short-id: "6e2db02bd362b772"
-  - name: "🇮🇹 意大利 | ITA 9"
-    server: "202.50.253.79"
-    port: 52014
-    type: "vless"
-    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    flow: "xtls-rprx-vision"
-    tls: true
-    servername: "cloudflare.com"
-    client-fingerprint: "random"
-    reality-opts:
-      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
-      short-id: "d4b7e8c1a9f2b3e5"
 proxy-groups:
   - name: "🚀 选择节点"
     type: "select"
     proxies:
-      - "🇩🇪 德国 | DEU 2"
       - "🇩🇪 德国 | DEU 12"
-      - "🇩🇪 德国 | DEU 7"
+      - "🇩🇪 德国 | DEU 2"
       - "🇮🇹 意大利 | ITA 5"
+      - "🇩🇪 德国 | DEU 7"
+      - "🇮🇹 意大利 | ITA 9"
       - "🇮🇹 意大利 | ITA 11"
       - "🇧🇷 巴西 | BRA 2"
-      - "🇮🇹 意大利 | ITA 9"
       - "DIRECT"
   - name: "♻️ 自动选择"
     type: "url-test"
     proxies:
-      - "🇩🇪 德国 | DEU 2"
       - "🇩🇪 德国 | DEU 12"
-      - "🇩🇪 德国 | DEU 7"
+      - "🇩🇪 德国 | DEU 2"
       - "🇮🇹 意大利 | ITA 5"
+      - "🇩🇪 德国 | DEU 7"
+      - "🇮🇹 意大利 | ITA 9"
       - "🇮🇹 意大利 | ITA 11"
       - "🇧🇷 巴西 | BRA 2"
-      - "🇮🇹 意大利 | ITA 9"
     url: "https://www.gstatic.com/generate_204"
     interval: 300
 rules:
