@@ -1,29 +1,907 @@
-# Google AI Studio / Gemini API + ChatGPT / OpenAI API + Binance / 币安（现货+永续）  生成: 2026-12-30 07:45:09  共 7 个节点
+# Google AI Studio / Gemini API + ChatGPT / OpenAI API + Binance / 币安（现货+永续）  生成: 2026-12-30 09:33:31  共 160 个节点
 port: 7890
 socks-port: 7891
 allow-lan: false
 mode: "rule"
 log-level: "info"
 proxies:
-  - name: "🇩🇪 德国 | DEU 12"
+  - name: "🇺🇸US_1778|3.1MB/s|M003-260806 [98b7bf4c8bd4]"
+    server: "156.154.245.83"
+    port: 443
+    type: "vless"
+    uuid: "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    tls: true
+    servername: "v2n5.11676767.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/doujin/channels/cbfp=chrome"
+      headers:
+        Host: "v2n5.11676767.xyz"
+        User-Agent: "Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.102 Safari/537.36"
+  - name: "JP - zhuhai.uk 02"
+    server: "fan.587475.xyz"
+    port: 443
+    type: "http"
+  - name: "🇯🇵 日本1"
+    server: "45.76.100.165"
+    port: 443
+    type: "vless"
+    uuid: "53427844-5ef5-4030-abbf-ec359c61e81d"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A"
+      short-id: "9dde1fdb"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "JP 🇯🇵 | @Raydikalx | 6B5760"
+    server: "43.130.226.85"
+    port: 443
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "Asd1234567@"
+  - name: "🇯🇵JP_1|4.3MB/s"
+    server: "18.182.134.122"
+    port: 443
+    type: "http"
+  - name: "DE 🇩🇪 | @Raydikalx | 0D6756"
+    server: "8.211.49.41"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "DE 🇩🇪 | @Raydikalx | DAF2F0"
+    server: "8.211.57.43"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "🇩🇪 德国 | DEU 20"
+    server: "47.87.184.38"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  - name: "DE 🇩🇪 | @Raydikalx | 8BCA71"
+    server: "47.87.179.3"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  - name: "DE 🇩🇪 | @Raydikalx | 60D49E"
+    server: "3.252.250.91"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4="
+  - name: "DE 🇩🇪 | @Raydikalx | EFCFDE"
+    server: "188.40.20.154"
+    port: 443
+    type: "vmess"
+    uuid: "e265efc4-9000-4167-9641-151bf3876f2d"
+    alterId: 0
+    cipher: "auto"
+  - name: "DE 🇩🇪 | @Raydikalx | 5CE713"
+    server: "47.87.184.200"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  - name: "🇫🇷FR_2|2.3MB/s"
+    server: "62.210.70.191"
+    port: 24667
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "62.210.70.191"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 11
+    down_mbps: 55
+  - name: "法国_法兰西岛_04"
+    server: "195.154.44.227"
+    port: 55668
+    type: "hysteria"
+    auth-str: "github.com/Alvin9999-newpac/fanqiang"
+    tls: true
+    servername: "195.154.44.227"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up: "20 Mbps"
+    down: "20 Mbps"
+  - name: "FR 🇫🇷 | @Raydikalx | B8B1E7"
+    server: "178.83.46.80"
+    port: 8080
+    type: "vless"
+    uuid: "e103ec4c-8ce5-4ba4-b511-cd05008b9249"
+    network: "http"
+    http-opts:
+      path: "/digikala"
+  - name: "DE 🇩🇪 | @Raydikalx | 12EAC0"
+    server: "8.211.48.66"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+  - name: "DE 🇩🇪 | @Raydikalx | 47E731"
+    server: "31.76.35.60"
+    port: 443
+    type: "vless"
+    uuid: "b8dca73b-657a-4855-b9cc-72a4d7143148"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "de1.googleservices.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: "e1724b9c6d3fa850"
+  - name: "DE - zhuhai.uk"
+    server: "male.windd.pics"
+    port: 34027
+    type: "anytls"
+    password: "501360df-b016-4a2f-afad-bfc224b19253"
+    tls: true
+    servername: "male.windd.pics"
+    skip-cert-verify: true
+  - name: "🇩🇪 德国 | DEU 10"
+    server: "47.87.184.48"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  - name: "🇩🇪DE_2|1.9MB/s"
     server: "8.209.96.89"
     port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-  - name: "🇩🇪 德国 | DEU 2"
+  - name: "DE 🇩🇪 | @Raydikalx | 364D60"
+    server: "48.102.237.97"
+    port: 8443
+    type: "vless"
+    uuid: "5b422ca3-79c1-489e-bf54-f9cfa937749d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "de2.seliora.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "PgZr-3jQ1St27DpDxmz8H0zG4sfjwQ2qijuEzon5D1s"
+      short-id: "c4e18a7d3f9052b6"
+  - name: "DE 🇩🇪 | @Raydikalx | F93D79"
     server: "34.254.180.71"
     port: 443
     type: "ss"
     cipher: "2022-blake3-chacha20-poly1305"
     password: "N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU="
-  - name: "🇮🇹 意大利 | ITA 5"
+  - name: "DE 🇩🇪 | @Raydikalx | 9CA91C"
+    server: "de1.seliora.ru"
+    port: 8443
+    type: "vless"
+    uuid: "5b422ca3-79c1-489e-bf54-f9cfa937749d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "de1.seliora.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5ZZ_TGKKm0MyxXKhzkjH3M-qp7I2sfm0HfyeBDD49W8"
+      short-id: "7f3a9c1e5b8d2460"
+  - name: "加拿大_Quebec_01"
+    server: "66.70.179.198"
+    port: 8444
+    type: "hysteria2"
+    password: "capadm0121188a:7GwCxrA3X6hhmf5ivbcHqNUl"
+    tls: true
+    servername: "vpn.local"
+    skip-cert-verify: true
+    obfs: "salamander"
+    obfs-password: "KCxd7iT2uwrrWvLM"
+  - name: "🇩🇪DE_3|3.1MB/s"
+    server: "47.87.178.216"
+    port: 443
+    type: "ss"
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+  - name: "法国_法兰西岛_02"
+    server: "163.172.117.163"
+    port: 36699
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "163.172.117.163"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: "PL 🇵🇱 | @Raydikalx | 958164"
+    server: "91.92.49.181"
+    port: 443
+    type: "vless"
+    uuid: "a4256f93-bffe-43e0-81ee-58139264e67f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "pola.amanservice.online"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0"
+      short-id: ""
+  - name: "法国_法兰西岛_03"
+    server: "62.210.70.191"
+    port: 24667
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "62.210.70.191"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: "FI 🇫🇮 | @Raydikalx | B76D67"
+    server: "187.55.160.130"
+    port: 443
+    type: "vless"
+    uuid: "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "fpkj306lyr.cdn.cachefleet.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "pY-63RNNytmb3ZcFaa4BF_nut2eJulhO6N8qD5ND0iI"
+      short-id: "084338296e4a90a7"
+  - name: "🇫🇷FR_3|1.2MB/s"
+    server: "195.154.44.227"
+    port: 55668
+    type: "hysteria"
+    auth-str: "github.com/Alvin9999-newpac/fanqiang"
+    tls: true
+    servername: "195.154.44.227"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 20
+    down_mbps: 20
+  - name: "PL 🇵🇱 | @Raydikalx | 68E84A"
+    server: "pnldir.connectads.ir"
+    port: 2089
+    type: "vless"
+    uuid: "37d5517c-c793-4d5b-a0d4-52b7f0fc3d56"
+    tls: true
+    servername: "www.apple.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ"
+      short-id: "f6a7b8c9"
+  - name: "FI 🇫🇮 | @Raydikalx | RU➜FI 727B21"
+    server: "176.108.246.235"
+    port: 2443
+    type: "vless"
+    uuid: "56eefeb6-cbb2-4f38-8074-635a9d921d8b"
+    tls: true
+    servername: "ru-cdn.cdn-ozon.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "3J5mYA5NziIVJi77fRsx9dZPYWzLkvaIz-cCdZQvhn8"
+      short-id: "ab90218fde328913"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc-service"
+  - name: "DE 🇩🇪 | @Raydikalx | FB36C5"
+    server: "de3.seliora.ru"
+    port: 8443
+    type: "vless"
+    uuid: "5b422ca3-79c1-489e-bf54-f9cfa937749d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "de3.seliora.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs"
+      short-id: "692d332656c3a86f"
+  - name: "PL 🇵🇱 | @Raydikalx | 08895B"
+    server: "pl.bubahero.com"
+    port: 443
+    type: "vless"
+    uuid: "cd77623e-2363-4589-be00-6eab19ef3c6f"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "pl.aether-runet.top"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "GmZv3anSeAeHr_cMFKr-6MPLli-nyKNatnY6P3AFK00"
+      short-id: "9c2378562188c3cb"
+  - name: "🇫🇷_FR_法国_IPV4"
+    server: "62.210.70.191"
+    port: 33221
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 11
+    down_mbps: 55
+  - name: "FI 🇫🇮 | @Raydikalx | RU➜FI 931539"
+    server: "iprofbuh.ru"
+    port: 443
+    type: "vless"
+    uuid: "542883ce-3b8f-4750-906c-a9ee56295816"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "iprofbuh.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "5lT6zFjOVuc0ksNlNmV7Kxm6oksjHXYvOjceja-rUGU"
+      short-id: "a1fcf368e8d53055"
+  - name: "🇳🇱NL_2|3.0MB/s"
+    server: "51.159.225.196"
+    port: 23856
+    type: "http"
+    password: "None"
+  - name: "DE 🇩🇪 | @Raydikalx | 40DC2A"
+    server: "de2.lalibobi.online"
+    port: 443
+    type: "vless"
+    uuid: "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "rheinmode.rtxownerez.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE"
+      short-id: "569eb4ca6edbd45f"
+  - name: "DE 🇩🇪 | @Raydikalx | E8D796"
+    server: "193.223.107.121"
+    port: 443
+    type: "vless"
+    uuid: "56e139e2-0092-4a80-8a78-95f1935121ca"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "photo.grani-api.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "ZDkmqCJ811ACXJBu7Ts2hpTjuK_twV6nNCEiwS9qH04"
+      short-id: "91b7c3a4e6d2f058"
+  - name: "🇳🇱NL_10|1.3MB/s"
+    server: "84.17.47.148"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "DE 🇩🇪 | @Raydikalx | A19B3B"
+    server: "157.173.18.91"
+    port: 443
+    type: "vless"
+    uuid: "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "rheinmode.rtxownerez.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE"
+      short-id: "569eb4ca6edbd45f"
+  - name: "法国_法兰西岛_01_2"
+    server: "62.210.70.191"
+    port: 33221
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "62.210.70.191"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: "DE 🇩🇪 | @Raydikalx | 6636AC"
+    server: "de4.seliora.ru"
+    port: 8443
+    type: "vless"
+    uuid: "5b422ca3-79c1-489e-bf54-f9cfa937749d"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "de4.seliora.ru"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs"
+      short-id: "692d332656c3a86f"
+  - name: "🇫🇷FR_1|1.2MB/s"
+    server: "163.172.117.163"
+    port: 36699
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "163.172.117.163"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up_mbps: 11
+    down_mbps: 55
+  - name: "🇳🇱NL_12|1.4MB/s"
+    server: "84.17.47.147"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "PL 🇵🇱 | @Raydikalx | E15BA7"
+    server: "95.85.253.199"
+    port: 443
+    type: "vless"
+    uuid: "180f01b2-629a-475b-ac36-080e0155b44a"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "lt.recloud.top"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zli_pfX8mw7Eiu2w7EjQ8IYQ1oVcTWxPZRmGJ_Fhals"
+      short-id: "295cbd241c"
+  - name: "DE 🇩🇪 | @Raydikalx | 6915AB"
+    server: "145.225.97.50"
+    port: 443
+    type: "vless"
+    uuid: "36e49413-107c-4631-94fc-ebcf86a00e21"
+    tls: true
+    servername: "hosting.lumafiles.space"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "q1sKTD-ADAp49kSIviG6QlKnhtvArejJPRowtbd_O28"
+      short-id: ""
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "意大利_Lombardy_01_2"
     server: "202.50.253.74"
     port: 19999
     type: "ss"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-  - name: "🇮🇹 意大利 | ITA 9"
+  - name: "FI 🇫🇮 | @Raydikalx | EDA954"
+    server: "89.124.252.147"
+    port: 20446
+    type: "vless"
+    uuid: "6b2724c5-f87b-45d3-b357-39a592fc6f43"
+    tls: true
+    servername: "lainaaheti.fi"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "1-mBr4zj15bagyIjzJB7uo81mjElXjyxgMhzLGCZ5UA"
+      short-id: "42e1e8e8fa1f97e9"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vnegrpc"
+  - name: "NL - zhuhai.uk 04"
+    server: "149.36.51.173"
+    port: 9443
+    type: "http"
+  - name: "🇳🇱NL_4|1.3MB/s"
+    server: "103.97.88.154"
+    port: 443
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇳🇱NL_4|2.4MB/s"
+    server: "84.17.47.125"
+    port: 9002
+    type: "http"
+  - name: "🇫🇷FR_2|1.8MB/s"
+    server: "82.66.235.221"
+    port: 443
+    type: "http"
+  - name: "🇳🇱NL_15|916KB/s"
+    server: "84.17.47.150"
+    port: 9002
+    type: "http"
+  - name: "PL 🇵🇱 | @Raydikalx | 0FB7B2"
+    server: "pl11.msqsub.org"
+    port: 8443
+    type: "vless"
+    uuid: "303e4cab-8509-49c0-b278-7eefbabcbc6b"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "estoxy.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "TVJ8XWKo7ngJ1wL0g3qWfki-zQDaXcBAXyCnWkDVUFc"
+      short-id: "292ef029c5ef5d0d"
+  - name: "🇷🇴 罗马尼亚-31AA0468"
+    server: "193.176.84.39"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-79ABF0C2"
+    server: "193.176.84.40"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_7|1.5MB/s"
+    server: "84.17.47.126"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴RO_12|628KB/s"
+    server: "193.176.84.33"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "None"
+  - name: "法国_法兰西岛_01"
+    server: "62.210.70.191"
+    port: 33221
+    type: "hysteria"
+    auth-str: "dongtaiwang.com"
+    tls: true
+    servername: "bing.com"
+    skip-cert-verify: true
+    alpn:
+      - "h3"
+    up: "11 Mbps"
+    down: "55 Mbps"
+  - name: "NL - zhuhai.uk 03"
+    server: "84.17.47.124"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "NL - zhuhai.uk 10"
+    server: "84.17.47.147"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "None"
+  - name: "🇷🇴 罗马尼亚-BB6FE7AB"
+    server: "193.176.84.24"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_5|4.2MB/s"
+    server: "84.17.47.147"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-7139EA68"
+    server: "193.176.84.37"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_16|1.2MB/s"
+    server: "84.17.47.146"
+    port: 9002
+    type: "http"
+  - name: "NL 🇳🇱 | @Raydikalx | 4E0630"
+    server: "amer.4x0.ir"
+    port: 443
+    type: "vless"
+    uuid: "ec1ad754-4ac8-4ed2-af70-2994fa95b1ea"
+    tls: true
+    servername: "amer.4x0.ir"
+  - name: "🇷🇴RO_19|1.4MB/s"
+    server: "193.176.84.23"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_4|3.1MB/s"
+    server: "193.176.84.31"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴RO_6|995KB/s"
+    server: "193.176.84.40"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴RO_10|2.9MB/s"
+    server: "193.176.84.38"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-C180F418"
+    server: "193.176.84.20"
+    port: 9002
+    type: "http"
+  - name: "NL - zhuhai.uk 02"
+    server: "84.17.47.125"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "None"
+  - name: "🇳🇱NL_17|1.2MB/s"
+    server: "84.17.47.149"
+    port: 9002
+    type: "http"
+  - name: "DE 🇩🇪 | @Raydikalx | RU➜DE 6D96DF"
+    server: "176.108.241.210"
+    port: 443
+    type: "vless"
+    uuid: "d1bf64e9-672c-4eae-9921-5e72aa8a2fed"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "staging.stream-book.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "txmBYPHsg2BXg1J9-HokrNNO_sZh_Zl3N_cU46Ck5gs"
+      short-id: "0d44312db16a14db"
+  - name: "🇷🇴 罗马尼亚-92A1C841"
+    server: "193.176.84.32"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_19|1.2MB/s"
+    server: "84.17.47.126"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_11|2.4MB/s"
+    server: "193.176.84.25"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_11|1.2MB/s"
+    server: "84.17.47.123"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_2|892KB/s"
+    server: "193.176.84.26"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🏁 未知-4B5E5F42"
+    server: "193.176.84.36"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_9|544KB/s"
+    server: "193.176.84.34"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴RO_7|3.3MB/s"
+    server: "193.176.84.30"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇳🇱NL_14|1.3MB/s"
+    server: "84.17.47.123"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇳🇱NL_7|866KB/s"
+    server: "84.17.47.149"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇳🇱NL_8|754KB/s"
+    server: "84.17.47.124"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_8|522KB/s"
+    server: "193.176.84.32"
+    port: 9002
+    type: "http"
+  - name: "🇳🇱NL_1|1.2MB/s"
+    server: "51.159.225.196"
+    port: 23856
+    type: "http"
+  - name: "🇳🇱NL_9|1.2MB/s"
+    server: "84.17.47.148"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴RO_10|1.0MB/s"
+    server: "193.176.84.31"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_5|1.9MB/s"
+    server: "193.176.84.30"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "IT 🇮🇹 | @Raydikalx | RU➜IT 851E58"
+    server: "31.58.191.73"
+    port: 9443
+    type: "vless"
+    uuid: "1c080f73-0f4b-4539-bf6b-e0ce97347cbf"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "it.jokervpn.space"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "w0AjCj84c1FwuuXJOyiLguMZqQnTEB-4sUlw2ulZKHM"
+      short-id: "43c5dad9"
+  - name: "🇳🇱NL_3|1.3MB/s"
+    server: "51.159.225.197"
+    port: 19362
+    type: "http"
+  - name: "🇳🇱 荷兰 | NLD 6"
+    server: "amer.4x0.ir"
+    port: 443
+    type: "vless"
+    uuid: "ec1ad754-4ac8-4ed2-af70-2994fa95b1ea"
+    tls: true
+    servername: "amer.4x0.ir"
+    alpn:
+      - "h2"
+      - "http/1.1"
+  - name: "🇷🇴RO_8|1.3MB/s"
+    server: "193.176.84.39"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇩🇪DE_8|2.9MB/s"
+    server: "158.173.154.3"
+    port: 9002
+    type: "http"
+  - name: "🇸🇬SG_1|760KB/s"
+    server: "185.250.38.137"
+    port: 443
+    type: "http"
+  - name: "🇳🇱NL_3|2.4MB/s"
+    server: "84.17.47.125"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "德国_黑森州_02_3"
+    server: "151.242.31.35"
+    port: 1270
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "DE 🇩🇪 | @Raydikalx | 074E3A"
+    server: "151.242.31.35"
+    port: 1270
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "🇷🇴RO_14|1.3MB/s"
+    server: "193.176.84.17"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "NL 🇳🇱 | @Raydikalx | C774AC"
+    server: "193.233.127.76"
+    port: 443
+    type: "vless"
+    uuid: "6ac87179-d95a-4794-85c2-65058e53bc97"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.nu.nl"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "pnuCubdtpaioDPV2iTUgSE3to5p3f42-Cx8J-vQysFw"
+      short-id: ""
+  - name: "🇷🇴RO_17|1.2MB/s"
+    server: "193.176.84.22"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "IL - zhuhai.uk"
+    server: "62.90.77.30"
+    port: 443
+    type: "http"
+  - name: "🇺🇸US美国丨yoyapai.com (2)_2_2"
+    server: "48.102.40.143"
+    port: 35947
+    type: "vless"
+    uuid: "4e291c34-0645-4d87-bcd5-65e87a3c9e66"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0"
+      short-id: "d480ba37937d80e2"
+  - name: "🇷🇴RO_6|1.0MB/s"
+    server: "193.176.84.26"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇮🇹IT_2|3.4MB/s"
+    server: "202.50.253.78"
+    port: 11371
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+    skip-cert-verify: true
+  - name: "🇷🇴 罗马尼亚-6F2EA36F"
+    server: "193.176.84.27"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-7112DD44"
+    server: "193.176.84.26"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-DF4D881C"
+    server: "193.176.84.19"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-A1103FFB"
+    server: "193.176.84.31"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_9|1.7MB/s"
+    server: "193.176.84.16"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇷🇴 罗马尼亚-788320FD"
+    server: "193.176.84.34"
+    port: 9002
+    type: "http"
+  - name: "FI 🇫🇮 | @Raydikalx | 1B3100"
+    server: "179.43.176.213"
+    port: 20486
+    type: "vless"
+    uuid: "d7ab16e8-3322-444d-b3c7-9ddc7f286215"
+    tls: true
+    servername: "lainaaheti.fi"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "tAaUWU60-RUu_fbZWUGBYgg0VZElR3wU5dCBjct0lw0"
+      short-id: "3f26b281834791c4"
+  - name: "🇳🇱NL_13|762KB/s"
+    server: "84.17.47.146"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇸🇬SG_1|2.7MB/s"
+    server: "185.250.38.135"
+    port: 443
+    type: "http"
+  - name: "🇷🇴 罗马尼亚-88784180"
+    server: "193.176.84.25"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_1|1.9MB/s"
+    server: "193.176.84.37"
+    port: 9002
+    type: "http"
+  - name: "🇷🇴RO_15|535KB/s"
+    server: "193.176.84.23"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇳🇱NL_5|1.0MB/s"
+    server: "185.140.209.235"
+    port: 443
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "IT 🇮🇹 | @Raydikalx | 9A3B1F"
+    server: "185.164.175.33"
+    port: 11371
+    type: "vmess"
+    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "xmfhlpy.com"
+  - name: "IT 🇮🇹 | @Raydikalx | AE2E27"
+    server: "202.50.253.79"
+    port: 52014
+    type: "vless"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇮🇹 意大利 | ITA 3"
     server: "202.50.253.79"
     port: 52014
     type: "vless"
@@ -35,7 +913,18 @@ proxies:
     reality-opts:
       public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
       short-id: "d4b7e8c1a9f2b3e5"
-  - name: "🇮🇹 意大利 | ITA 11"
+  - name: "US 🇺🇸 | @Raydikalx | BF31AB"
+    server: "48.102.40.143"
+    port: 49866
+    type: "vless"
+    uuid: "4e291c34-0645-4d87-bcd5-65e87a3c9e66"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "F9_5qGCaryNyHGR8oIquAg3uak67BoLiGWetuWoHCEo"
+      short-id: "5939e2e7818891"
+  - name: "🇮🇹IT_5|1.8MB/s"
     server: "202.50.253.78"
     port: 11371
     type: "vmess"
@@ -44,18 +933,155 @@ proxies:
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "🇩🇪 德国 | DEU 7"
-    server: "151.242.31.35"
-    port: 1270
-    type: "vmess"
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
+  - name: "US 🇺🇸 | @Raydikalx | RU➜US 86C90A"
+    server: "us.u1.1tut1.click"
+    port: 443
+    type: "vless"
+    uuid: "7fe96d39-d98a-4bd1-9e40-8b37b721e09f"
     tls: true
-    servername: "xmfhlpy.com"
-    skip-cert-verify: true
-  - name: "🇧🇷 巴西 | BRA 2"
+    servername: "id.vk.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
+      short-id: ""
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vless-grpc-reality"
+  - name: "🇷🇴RO_13|830KB/s"
+    server: "193.176.84.21"
+    port: 9002
+    type: "http"
+    password: "None"
+  - name: "🇷🇴RO_2|1.3MB/s"
+    server: "193.176.84.27"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "US 🇺🇸 | @Raydikalx | EC205E"
+    server: "48.102.40.143"
+    port: 39233
+    type: "vless"
+    uuid: "4e291c34-0645-4d87-bcd5-65e87a3c9e66"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "-8QwkosEJNNT1zbVJde2uLd7Bn6LJSMt0zv9o9ek-QU"
+      short-id: "c010abae"
+  - name: "US 🇺🇸 | @Raydikalx | 54B01F"
+    server: "48.102.40.143"
+    port: 41673
+    type: "vless"
+    uuid: "4e291c34-0645-4d87-bcd5-65e87a3c9e66"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "GHdRAhIoFSiIHzV-1xLqoYQ3CGPUj52pbj-RAtDIekY"
+      short-id: "d5c703dc41"
+  - name: "🇸🇬SG_3|1.2MB/s"
+    server: "154.26.138.229"
+    port: 443
+    type: "http"
+  - name: "US 🇺🇸 | @Raydikalx | 191EE3"
+    server: "48.102.40.143"
+    port: 18532
+    type: "vless"
+    uuid: "4e291c34-0645-4d87-bcd5-65e87a3c9e66"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "eXR8eEAP3exggwW7iGohMiYl9BAMXxQOQ8BpodCXBDI"
+      short-id: "67a313"
+  - name: "🇯🇵JP_2|1.7MB/s"
+    server: "103.248.150.166"
+    port: 42000
+    type: "socks5"
+    username: "x0dM1dTw"
+    password: "ZWCdC3C1"
+  - name: "🇷🇴RO_3|2.6MB/s"
+    server: "193.176.84.19"
+    port: 9002
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "🇺🇸US美国丨yoyapai.com_2"
+    server: "48.102.40.143"
+    port: 13496
+    type: "vless"
+    uuid: "4e291c34-0645-4d87-bcd5-65e87a3c9e66"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "x1HbToy2KZgDNNJVgQZcPue_pOMYbDAwsbzzugHisyU"
+      short-id: "6649ac88"
+  - name: "🇸🇬SG_2|1.3MB/s"
+    server: "154.26.139.14"
+    port: 443
+    type: "http"
+  - name: "FR - zhuhai.uk"
+    server: "31.32.19.111"
+    port: 8081
+    type: "http"
+    username: "null"
+    password: "null"
+  - name: "PL 🇵🇱 | @Raydikalx | 5C2743"
+    server: "sprout.sport.sowt2.app"
+    port: 443
+    type: "vless"
+    uuid: "61c48d35-1afe-44fd-a837-4a70e496f18c"
+    tls: true
+    servername: "sprout.sport.sowt2.app"
+    network: "ws"
+    ws-opts:
+      path: "/gateway/v1/ws/d278a5202ad59252716893c94c3f5a37"
+      headers:
+        Host: "sprout.sport.sowt2.app"
+  - name: "🇸🇬SG_2|544KB/s"
+    server: "154.26.138.78"
+    port: 443
+    type: "http"
+  - name: "US 🇺🇸 | @Raydikalx | E5CB92"
+    server: "48.102.40.143"
+    port: 58428
+    type: "vless"
+    uuid: "4e291c34-0645-4d87-bcd5-65e87a3c9e66"
+    tls: true
+    servername: "www.cloudflare.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "wZh5ciSgudDzMEWPu9ekKjQnLUl8KFeSWksVHeosLzc"
+      short-id: "bcb9054b1f6925"
+  - name: "NL 🇳🇱 | @Raydikalx | 14F1CC"
+    server: "79.182.39.16"
+    port: 443
+    type: "vless"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: true
+    servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
+  - name: "🇨🇱 智利 | CHL"
+    server: "130.94.104.132"
+    port: 443
+    type: "vless"
+    uuid: "8380a294-f800-4fa1-aa02-fdaaf1e60316"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s"
+      short-id: "fc3c7dcee5b06c3b"
+  - name: "🇧🇷BR_1|1016KB/s"
     server: "151.243.137.69"
     port: 443
     type: "vless"
@@ -67,28 +1093,528 @@ proxies:
     reality-opts:
       public-key: "N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI"
       short-id: "6e2db02bd362b772"
+  - name: "🇲🇽MX_2|753KB/s|K001-260618 [0b122abd97a1]"
+    server: "72.57.228.30"
+    port: 62000
+    type: "socks5"
+    username: "UBXich0K"
+    password: "VvUAFi2E"
+  - name: "🇯🇵 日本3"
+    server: "139.162.91.182"
+    port: 443
+    type: "vless"
+    uuid: "b4ec7f6b-b41e-4018-9f76-19204e138db9"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU"
+      short-id: "db1a5f5e"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "荷兰_林堡省_03"
+    server: "79.182.39.16"
+    port: 443
+    type: "vless"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    tls: true
+    servername: "15b171g.nl7.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
+      short-id: "50a749f0eccb628c"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "5b79e8a94241"
+  - name: "AZ 🇦🇿 | @Raydikalx | 180A21"
+    server: "bw9sh7z3e.szf-7jzjeznleuxj-node.552213.xyz"
+    port: 29105
+    type: "vless"
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "makona.is"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg"
+      short-id: "c6c33208"
+  - name: "AZ 🇦🇿 | @Raydikalx | 015F8D"
+    server: "o5cwa1mge.szf-7jzjeznleuxj-node.552213.xyz"
+    port: 29105
+    type: "vless"
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "makona.is"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg"
+      short-id: "c6c33208"
+  - name: "🇲🇽MX_1|754KB/s|K001-260618 [2b33d64efd58]"
+    server: "72.57.228.87"
+    port: 62000
+    type: "socks5"
+    username: "UBXich0K"
+    password: "VvUAFi2E"
+  - name: "🇯🇵 日本4_3"
+    server: "139.162.91.247"
+    port: 443
+    type: "vless"
+    uuid: "e7fed8d9-9f77-4057-a37c-c4e3c13f4d00"
+    tls: true
+    servername: "itunes.apple.com"
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "NmwbzVsKmWKf35Zdq82hIVfyvVgb10m9SpsELZm7v1Y"
+      short-id: "3237556a"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "MK 🇲🇰 | @Raydikalx | 6C15D4"
+    server: "5zihi9mme.szf-7jzjeznleuxj-node.552213.xyz"
+    port: 36105
+    type: "vless"
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "makona.is"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg"
+      short-id: "c6c33208"
+  - name: "🇹🇭TH_1|2.7MB/s"
+    server: "103.14.164.202"
+    port: 42000
+    type: "socks5"
+    username: "route164JIa2CBPxfy"
+    password: "VAwyJQX0iKMJiyCw5UVK9wGH"
+  - name: "DE 🇩🇪 | @Raydikalx | EDD54C"
+    server: "snaked.puffixhosting.com"
+    port: 443
+    type: "vless"
+    uuid: "a5173bc9-af65-4f61-a534-54f752d954b7"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "snaked.puffixhosting.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "qRpy9J2wZb2OVN2pvQjb9msI7_1QlxlJjNspevRA_TE"
+      short-id: "79280fb0f1a968a3"
+  - name: "KG 🇰🇬 | @Raydikalx | 3305F5"
+    server: "t9kxp226e.szf-7jzjeznleuxj-node.552213.xyz"
+    port: 27105
+    type: "vless"
+    uuid: "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "makona.is"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg"
+      short-id: "c6c33208"
+  - name: "DE 🇩🇪 | @Raydikalx | 75507A"
+    server: "1565446e5c.xorvia.ir"
+    port: 443
+    type: "vless"
+    uuid: "da0aefed-1166-4020-b855-8f3ff16729ca"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "static.214.145.90.157.clients.your-server.de"
+  - name: "🇰🇿KZ哈萨克斯坦丨yoyapai.com_2"
+    server: "176.12.79.55"
+    port: 443
+    type: "vless"
+    uuid: "991a2857-4944-42d7-b5da-cd62e102efee"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "kz2.s812331.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As"
+      short-id: "a42edba9fd083572"
+  - name: "JP日本(mibei77.com 米贝节点分享)"
+    server: "176.12.79.55"
+    port: 443
+    type: "vless"
+    uuid: "991a2857-4944-42d7-b5da-cd62e102efee"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "kz2.s812331.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As"
+      short-id: "a42edba9fd083572"
+  - name: "捷克(mibei77.com 米贝节点分享)"
+    server: "46.28.70.173"
+    port: 443
+    type: "vless"
+    uuid: "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY"
+      short-id: "2c15383bd35ced09"
+  - name: "US美国(mibei77.com 米贝节点分享) (24)_2"
+    server: "199.19.77.70"
+    port: 443
+    type: "vless"
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "da1c91t.es2.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
+  - name: "US美国(mibei77.com 米贝节点分享) (46)_2"
+    server: "199.19.77.70"
+    port: 443
+    type: "vless"
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
+    flow: "xtls-rprx-vision"
+    tls: true
+    servername: "da1c91t.es2.hopnode.icu"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
 proxy-groups:
   - name: "🚀 选择节点"
     type: "select"
     proxies:
-      - "🇩🇪 德国 | DEU 12"
-      - "🇩🇪 德国 | DEU 2"
-      - "🇮🇹 意大利 | ITA 5"
-      - "🇮🇹 意大利 | ITA 9"
-      - "🇮🇹 意大利 | ITA 11"
-      - "🇩🇪 德国 | DEU 7"
-      - "🇧🇷 巴西 | BRA 2"
+      - "🇺🇸US_1778|3.1MB/s|M003-260806 [98b7bf4c8bd4]"
+      - "JP - zhuhai.uk 02"
+      - "🇯🇵 日本1"
+      - "JP 🇯🇵 | @Raydikalx | 6B5760"
+      - "🇯🇵JP_1|4.3MB/s"
+      - "DE 🇩🇪 | @Raydikalx | 0D6756"
+      - "DE 🇩🇪 | @Raydikalx | DAF2F0"
+      - "🇩🇪 德国 | DEU 20"
+      - "DE 🇩🇪 | @Raydikalx | 8BCA71"
+      - "DE 🇩🇪 | @Raydikalx | 60D49E"
+      - "DE 🇩🇪 | @Raydikalx | EFCFDE"
+      - "DE 🇩🇪 | @Raydikalx | 5CE713"
+      - "🇫🇷FR_2|2.3MB/s"
+      - "法国_法兰西岛_04"
+      - "FR 🇫🇷 | @Raydikalx | B8B1E7"
+      - "DE 🇩🇪 | @Raydikalx | 12EAC0"
+      - "DE 🇩🇪 | @Raydikalx | 47E731"
+      - "DE - zhuhai.uk"
+      - "🇩🇪 德国 | DEU 10"
+      - "🇩🇪DE_2|1.9MB/s"
+      - "DE 🇩🇪 | @Raydikalx | 364D60"
+      - "DE 🇩🇪 | @Raydikalx | F93D79"
+      - "DE 🇩🇪 | @Raydikalx | 9CA91C"
+      - "加拿大_Quebec_01"
+      - "🇩🇪DE_3|3.1MB/s"
+      - "法国_法兰西岛_02"
+      - "PL 🇵🇱 | @Raydikalx | 958164"
+      - "法国_法兰西岛_03"
+      - "FI 🇫🇮 | @Raydikalx | B76D67"
+      - "🇫🇷FR_3|1.2MB/s"
+      - "PL 🇵🇱 | @Raydikalx | 68E84A"
+      - "FI 🇫🇮 | @Raydikalx | RU➜FI 727B21"
+      - "DE 🇩🇪 | @Raydikalx | FB36C5"
+      - "PL 🇵🇱 | @Raydikalx | 08895B"
+      - "🇫🇷_FR_法国_IPV4"
+      - "FI 🇫🇮 | @Raydikalx | RU➜FI 931539"
+      - "🇳🇱NL_2|3.0MB/s"
+      - "DE 🇩🇪 | @Raydikalx | 40DC2A"
+      - "DE 🇩🇪 | @Raydikalx | E8D796"
+      - "🇳🇱NL_10|1.3MB/s"
+      - "DE 🇩🇪 | @Raydikalx | A19B3B"
+      - "法国_法兰西岛_01_2"
+      - "DE 🇩🇪 | @Raydikalx | 6636AC"
+      - "🇫🇷FR_1|1.2MB/s"
+      - "🇳🇱NL_12|1.4MB/s"
+      - "PL 🇵🇱 | @Raydikalx | E15BA7"
+      - "DE 🇩🇪 | @Raydikalx | 6915AB"
+      - "意大利_Lombardy_01_2"
+      - "FI 🇫🇮 | @Raydikalx | EDA954"
+      - "NL - zhuhai.uk 04"
+      - "🇳🇱NL_4|1.3MB/s"
+      - "🇳🇱NL_4|2.4MB/s"
+      - "🇫🇷FR_2|1.8MB/s"
+      - "🇳🇱NL_15|916KB/s"
+      - "PL 🇵🇱 | @Raydikalx | 0FB7B2"
+      - "🇷🇴 罗马尼亚-31AA0468"
+      - "🇷🇴 罗马尼亚-79ABF0C2"
+      - "🇳🇱NL_7|1.5MB/s"
+      - "🇷🇴RO_12|628KB/s"
+      - "法国_法兰西岛_01"
+      - "NL - zhuhai.uk 03"
+      - "NL - zhuhai.uk 10"
+      - "🇷🇴 罗马尼亚-BB6FE7AB"
+      - "🇳🇱NL_5|4.2MB/s"
+      - "🇷🇴 罗马尼亚-7139EA68"
+      - "🇳🇱NL_16|1.2MB/s"
+      - "NL 🇳🇱 | @Raydikalx | 4E0630"
+      - "🇷🇴RO_19|1.4MB/s"
+      - "🇷🇴RO_4|3.1MB/s"
+      - "🇷🇴RO_6|995KB/s"
+      - "🇷🇴RO_10|2.9MB/s"
+      - "🇷🇴 罗马尼亚-C180F418"
+      - "NL - zhuhai.uk 02"
+      - "🇳🇱NL_17|1.2MB/s"
+      - "DE 🇩🇪 | @Raydikalx | RU➜DE 6D96DF"
+      - "🇷🇴 罗马尼亚-92A1C841"
+      - "🇳🇱NL_19|1.2MB/s"
+      - "🇷🇴RO_11|2.4MB/s"
+      - "🇳🇱NL_11|1.2MB/s"
+      - "🇷🇴RO_2|892KB/s"
+      - "🏁 未知-4B5E5F42"
+      - "🇷🇴RO_9|544KB/s"
+      - "🇷🇴RO_7|3.3MB/s"
+      - "🇳🇱NL_14|1.3MB/s"
+      - "🇳🇱NL_7|866KB/s"
+      - "🇳🇱NL_8|754KB/s"
+      - "🇷🇴RO_8|522KB/s"
+      - "🇳🇱NL_1|1.2MB/s"
+      - "🇳🇱NL_9|1.2MB/s"
+      - "🇷🇴RO_10|1.0MB/s"
+      - "🇷🇴RO_5|1.9MB/s"
+      - "IT 🇮🇹 | @Raydikalx | RU➜IT 851E58"
+      - "🇳🇱NL_3|1.3MB/s"
+      - "🇳🇱 荷兰 | NLD 6"
+      - "🇷🇴RO_8|1.3MB/s"
+      - "🇩🇪DE_8|2.9MB/s"
+      - "🇸🇬SG_1|760KB/s"
+      - "🇳🇱NL_3|2.4MB/s"
+      - "德国_黑森州_02_3"
+      - "DE 🇩🇪 | @Raydikalx | 074E3A"
+      - "🇷🇴RO_14|1.3MB/s"
+      - "NL 🇳🇱 | @Raydikalx | C774AC"
+      - "🇷🇴RO_17|1.2MB/s"
+      - "IL - zhuhai.uk"
+      - "🇺🇸US美国丨yoyapai.com (2)_2_2"
+      - "🇷🇴RO_6|1.0MB/s"
+      - "🇮🇹IT_2|3.4MB/s"
+      - "🇷🇴 罗马尼亚-6F2EA36F"
+      - "🇷🇴 罗马尼亚-7112DD44"
+      - "🇷🇴 罗马尼亚-DF4D881C"
+      - "🇷🇴 罗马尼亚-A1103FFB"
+      - "🇷🇴RO_9|1.7MB/s"
+      - "🇷🇴 罗马尼亚-788320FD"
+      - "FI 🇫🇮 | @Raydikalx | 1B3100"
+      - "🇳🇱NL_13|762KB/s"
+      - "🇸🇬SG_1|2.7MB/s"
+      - "🇷🇴 罗马尼亚-88784180"
+      - "🇷🇴RO_1|1.9MB/s"
+      - "🇷🇴RO_15|535KB/s"
+      - "🇳🇱NL_5|1.0MB/s"
+      - "IT 🇮🇹 | @Raydikalx | 9A3B1F"
+      - "IT 🇮🇹 | @Raydikalx | AE2E27"
+      - "🇮🇹 意大利 | ITA 3"
+      - "US 🇺🇸 | @Raydikalx | BF31AB"
+      - "🇮🇹IT_5|1.8MB/s"
+      - "US 🇺🇸 | @Raydikalx | RU➜US 86C90A"
+      - "🇷🇴RO_13|830KB/s"
+      - "🇷🇴RO_2|1.3MB/s"
+      - "US 🇺🇸 | @Raydikalx | EC205E"
+      - "US 🇺🇸 | @Raydikalx | 54B01F"
+      - "🇸🇬SG_3|1.2MB/s"
+      - "US 🇺🇸 | @Raydikalx | 191EE3"
+      - "🇯🇵JP_2|1.7MB/s"
+      - "🇷🇴RO_3|2.6MB/s"
+      - "🇺🇸US美国丨yoyapai.com_2"
+      - "🇸🇬SG_2|1.3MB/s"
+      - "FR - zhuhai.uk"
+      - "PL 🇵🇱 | @Raydikalx | 5C2743"
+      - "🇸🇬SG_2|544KB/s"
+      - "US 🇺🇸 | @Raydikalx | E5CB92"
+      - "NL 🇳🇱 | @Raydikalx | 14F1CC"
+      - "🇨🇱 智利 | CHL"
+      - "🇧🇷BR_1|1016KB/s"
+      - "🇲🇽MX_2|753KB/s|K001-260618 [0b122abd97a1]"
+      - "🇯🇵 日本3"
+      - "荷兰_林堡省_03"
+      - "AZ 🇦🇿 | @Raydikalx | 180A21"
+      - "AZ 🇦🇿 | @Raydikalx | 015F8D"
+      - "🇲🇽MX_1|754KB/s|K001-260618 [2b33d64efd58]"
+      - "🇯🇵 日本4_3"
+      - "MK 🇲🇰 | @Raydikalx | 6C15D4"
+      - "🇹🇭TH_1|2.7MB/s"
+      - "DE 🇩🇪 | @Raydikalx | EDD54C"
+      - "KG 🇰🇬 | @Raydikalx | 3305F5"
+      - "DE 🇩🇪 | @Raydikalx | 75507A"
+      - "🇰🇿KZ哈萨克斯坦丨yoyapai.com_2"
+      - "JP日本(mibei77.com 米贝节点分享)"
+      - "捷克(mibei77.com 米贝节点分享)"
+      - "US美国(mibei77.com 米贝节点分享) (24)_2"
+      - "US美国(mibei77.com 米贝节点分享) (46)_2"
       - "DIRECT"
   - name: "♻️ 自动选择"
     type: "url-test"
     proxies:
-      - "🇩🇪 德国 | DEU 12"
-      - "🇩🇪 德国 | DEU 2"
-      - "🇮🇹 意大利 | ITA 5"
-      - "🇮🇹 意大利 | ITA 9"
-      - "🇮🇹 意大利 | ITA 11"
-      - "🇩🇪 德国 | DEU 7"
-      - "🇧🇷 巴西 | BRA 2"
+      - "🇺🇸US_1778|3.1MB/s|M003-260806 [98b7bf4c8bd4]"
+      - "JP - zhuhai.uk 02"
+      - "🇯🇵 日本1"
+      - "JP 🇯🇵 | @Raydikalx | 6B5760"
+      - "🇯🇵JP_1|4.3MB/s"
+      - "DE 🇩🇪 | @Raydikalx | 0D6756"
+      - "DE 🇩🇪 | @Raydikalx | DAF2F0"
+      - "🇩🇪 德国 | DEU 20"
+      - "DE 🇩🇪 | @Raydikalx | 8BCA71"
+      - "DE 🇩🇪 | @Raydikalx | 60D49E"
+      - "DE 🇩🇪 | @Raydikalx | EFCFDE"
+      - "DE 🇩🇪 | @Raydikalx | 5CE713"
+      - "🇫🇷FR_2|2.3MB/s"
+      - "法国_法兰西岛_04"
+      - "FR 🇫🇷 | @Raydikalx | B8B1E7"
+      - "DE 🇩🇪 | @Raydikalx | 12EAC0"
+      - "DE 🇩🇪 | @Raydikalx | 47E731"
+      - "DE - zhuhai.uk"
+      - "🇩🇪 德国 | DEU 10"
+      - "🇩🇪DE_2|1.9MB/s"
+      - "DE 🇩🇪 | @Raydikalx | 364D60"
+      - "DE 🇩🇪 | @Raydikalx | F93D79"
+      - "DE 🇩🇪 | @Raydikalx | 9CA91C"
+      - "加拿大_Quebec_01"
+      - "🇩🇪DE_3|3.1MB/s"
+      - "法国_法兰西岛_02"
+      - "PL 🇵🇱 | @Raydikalx | 958164"
+      - "法国_法兰西岛_03"
+      - "FI 🇫🇮 | @Raydikalx | B76D67"
+      - "🇫🇷FR_3|1.2MB/s"
+      - "PL 🇵🇱 | @Raydikalx | 68E84A"
+      - "FI 🇫🇮 | @Raydikalx | RU➜FI 727B21"
+      - "DE 🇩🇪 | @Raydikalx | FB36C5"
+      - "PL 🇵🇱 | @Raydikalx | 08895B"
+      - "🇫🇷_FR_法国_IPV4"
+      - "FI 🇫🇮 | @Raydikalx | RU➜FI 931539"
+      - "🇳🇱NL_2|3.0MB/s"
+      - "DE 🇩🇪 | @Raydikalx | 40DC2A"
+      - "DE 🇩🇪 | @Raydikalx | E8D796"
+      - "🇳🇱NL_10|1.3MB/s"
+      - "DE 🇩🇪 | @Raydikalx | A19B3B"
+      - "法国_法兰西岛_01_2"
+      - "DE 🇩🇪 | @Raydikalx | 6636AC"
+      - "🇫🇷FR_1|1.2MB/s"
+      - "🇳🇱NL_12|1.4MB/s"
+      - "PL 🇵🇱 | @Raydikalx | E15BA7"
+      - "DE 🇩🇪 | @Raydikalx | 6915AB"
+      - "意大利_Lombardy_01_2"
+      - "FI 🇫🇮 | @Raydikalx | EDA954"
+      - "NL - zhuhai.uk 04"
+      - "🇳🇱NL_4|1.3MB/s"
+      - "🇳🇱NL_4|2.4MB/s"
+      - "🇫🇷FR_2|1.8MB/s"
+      - "🇳🇱NL_15|916KB/s"
+      - "PL 🇵🇱 | @Raydikalx | 0FB7B2"
+      - "🇷🇴 罗马尼亚-31AA0468"
+      - "🇷🇴 罗马尼亚-79ABF0C2"
+      - "🇳🇱NL_7|1.5MB/s"
+      - "🇷🇴RO_12|628KB/s"
+      - "法国_法兰西岛_01"
+      - "NL - zhuhai.uk 03"
+      - "NL - zhuhai.uk 10"
+      - "🇷🇴 罗马尼亚-BB6FE7AB"
+      - "🇳🇱NL_5|4.2MB/s"
+      - "🇷🇴 罗马尼亚-7139EA68"
+      - "🇳🇱NL_16|1.2MB/s"
+      - "NL 🇳🇱 | @Raydikalx | 4E0630"
+      - "🇷🇴RO_19|1.4MB/s"
+      - "🇷🇴RO_4|3.1MB/s"
+      - "🇷🇴RO_6|995KB/s"
+      - "🇷🇴RO_10|2.9MB/s"
+      - "🇷🇴 罗马尼亚-C180F418"
+      - "NL - zhuhai.uk 02"
+      - "🇳🇱NL_17|1.2MB/s"
+      - "DE 🇩🇪 | @Raydikalx | RU➜DE 6D96DF"
+      - "🇷🇴 罗马尼亚-92A1C841"
+      - "🇳🇱NL_19|1.2MB/s"
+      - "🇷🇴RO_11|2.4MB/s"
+      - "🇳🇱NL_11|1.2MB/s"
+      - "🇷🇴RO_2|892KB/s"
+      - "🏁 未知-4B5E5F42"
+      - "🇷🇴RO_9|544KB/s"
+      - "🇷🇴RO_7|3.3MB/s"
+      - "🇳🇱NL_14|1.3MB/s"
+      - "🇳🇱NL_7|866KB/s"
+      - "🇳🇱NL_8|754KB/s"
+      - "🇷🇴RO_8|522KB/s"
+      - "🇳🇱NL_1|1.2MB/s"
+      - "🇳🇱NL_9|1.2MB/s"
+      - "🇷🇴RO_10|1.0MB/s"
+      - "🇷🇴RO_5|1.9MB/s"
+      - "IT 🇮🇹 | @Raydikalx | RU➜IT 851E58"
+      - "🇳🇱NL_3|1.3MB/s"
+      - "🇳🇱 荷兰 | NLD 6"
+      - "🇷🇴RO_8|1.3MB/s"
+      - "🇩🇪DE_8|2.9MB/s"
+      - "🇸🇬SG_1|760KB/s"
+      - "🇳🇱NL_3|2.4MB/s"
+      - "德国_黑森州_02_3"
+      - "DE 🇩🇪 | @Raydikalx | 074E3A"
+      - "🇷🇴RO_14|1.3MB/s"
+      - "NL 🇳🇱 | @Raydikalx | C774AC"
+      - "🇷🇴RO_17|1.2MB/s"
+      - "IL - zhuhai.uk"
+      - "🇺🇸US美国丨yoyapai.com (2)_2_2"
+      - "🇷🇴RO_6|1.0MB/s"
+      - "🇮🇹IT_2|3.4MB/s"
+      - "🇷🇴 罗马尼亚-6F2EA36F"
+      - "🇷🇴 罗马尼亚-7112DD44"
+      - "🇷🇴 罗马尼亚-DF4D881C"
+      - "🇷🇴 罗马尼亚-A1103FFB"
+      - "🇷🇴RO_9|1.7MB/s"
+      - "🇷🇴 罗马尼亚-788320FD"
+      - "FI 🇫🇮 | @Raydikalx | 1B3100"
+      - "🇳🇱NL_13|762KB/s"
+      - "🇸🇬SG_1|2.7MB/s"
+      - "🇷🇴 罗马尼亚-88784180"
+      - "🇷🇴RO_1|1.9MB/s"
+      - "🇷🇴RO_15|535KB/s"
+      - "🇳🇱NL_5|1.0MB/s"
+      - "IT 🇮🇹 | @Raydikalx | 9A3B1F"
+      - "IT 🇮🇹 | @Raydikalx | AE2E27"
+      - "🇮🇹 意大利 | ITA 3"
+      - "US 🇺🇸 | @Raydikalx | BF31AB"
+      - "🇮🇹IT_5|1.8MB/s"
+      - "US 🇺🇸 | @Raydikalx | RU➜US 86C90A"
+      - "🇷🇴RO_13|830KB/s"
+      - "🇷🇴RO_2|1.3MB/s"
+      - "US 🇺🇸 | @Raydikalx | EC205E"
+      - "US 🇺🇸 | @Raydikalx | 54B01F"
+      - "🇸🇬SG_3|1.2MB/s"
+      - "US 🇺🇸 | @Raydikalx | 191EE3"
+      - "🇯🇵JP_2|1.7MB/s"
+      - "🇷🇴RO_3|2.6MB/s"
+      - "🇺🇸US美国丨yoyapai.com_2"
+      - "🇸🇬SG_2|1.3MB/s"
+      - "FR - zhuhai.uk"
+      - "PL 🇵🇱 | @Raydikalx | 5C2743"
+      - "🇸🇬SG_2|544KB/s"
+      - "US 🇺🇸 | @Raydikalx | E5CB92"
+      - "NL 🇳🇱 | @Raydikalx | 14F1CC"
+      - "🇨🇱 智利 | CHL"
+      - "🇧🇷BR_1|1016KB/s"
+      - "🇲🇽MX_2|753KB/s|K001-260618 [0b122abd97a1]"
+      - "🇯🇵 日本3"
+      - "荷兰_林堡省_03"
+      - "AZ 🇦🇿 | @Raydikalx | 180A21"
+      - "AZ 🇦🇿 | @Raydikalx | 015F8D"
+      - "🇲🇽MX_1|754KB/s|K001-260618 [2b33d64efd58]"
+      - "🇯🇵 日本4_3"
+      - "MK 🇲🇰 | @Raydikalx | 6C15D4"
+      - "🇹🇭TH_1|2.7MB/s"
+      - "DE 🇩🇪 | @Raydikalx | EDD54C"
+      - "KG 🇰🇬 | @Raydikalx | 3305F5"
+      - "DE 🇩🇪 | @Raydikalx | 75507A"
+      - "🇰🇿KZ哈萨克斯坦丨yoyapai.com_2"
+      - "JP日本(mibei77.com 米贝节点分享)"
+      - "捷克(mibei77.com 米贝节点分享)"
+      - "US美国(mibei77.com 米贝节点分享) (24)_2"
+      - "US美国(mibei77.com 米贝节点分享) (46)_2"
     url: "https://www.gstatic.com/generate_204"
     interval: 300
 rules:
